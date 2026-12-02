@@ -1,0 +1,26 @@
+STORE_ID,STORE_NAME,REGION,CITY,OPENED_DATE,SQ_FT
+1,CitrusMart Duluth,North,Duluth,2015-06-01,19370
+2,CitrusMart Fargo,North,Fargo,2018-11-01,20740
+3,CitrusMart Marquette,North,Marquette,2021-04-01,22110
+4,CitrusMart Bemidji,North,Bemidji,2012-09-01,23480
+5,CitrusMart Grand Forks,North,Grand Forks,2015-02-01,24850
+6,CitrusMart Tampa,South,Tampa,2018-07-01,26220
+7,CitrusMart Savannah,South,Savannah,2021-12-01,27590
+8,CitrusMart Mobile,South,Mobile,2012-05-01,28960
+9,CitrusMart Baton Rouge,South,Baton Rouge,2015-10-01,30330
+10,CitrusMart Austin,South,Austin,2018-03-01,31700
+11,CitrusMart Boston,East,Boston,2021-08-01,19070
+12,CitrusMart Hartford,East,Hartford,2012-01-01,20440
+13,CitrusMart Albany,East,Albany,2015-06-01,21810
+14,CitrusMart Providence,East,Providence,2018-11-01,23180
+15,CitrusMart Portland,East,Portland,2021-04-01,24550
+16,CitrusMart Sacramento,West,Sacramento,2012-09-01,25920
+17,CitrusMart Fresno,West,Fresno,2015-02-01,27290
+18,CitrusMart Reno,West,Reno,2018-07-01,28660
+19,CitrusMart Boise,West,Boise,2021-12-01,30030
+20,CitrusMart Eugene,West,Eugene,2012-05-01,31400
+21,CitrusMart Omaha,Central,Omaha,2015-10-01,18770
+22,CitrusMart Wichita,Central,Wichita,2018-03-01,20140
+23,CitrusMart Tulsa,Central,Tulsa,2021-08-01,21510
+24,CitrusMart Des Moines,Central,Des Moines,2012-01-01,22880
+25,CitrusMart Springfield,Central,Springfield,2015-06-01,24250
